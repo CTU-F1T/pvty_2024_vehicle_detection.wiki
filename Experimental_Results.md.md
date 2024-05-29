@@ -34,16 +34,16 @@ The translation measurements compare the actual (real) positions of the opponent
 The rotation measurements compare the actual (real) orientations of the opponent vehicle with the orientations detected using AprilTag and gradient merge methods. The graph below shows the results:
 - **Analysis:**
   - The AprilTag detection method shows good accuracy when the tag is visible.
-  - The gradient merge method utilizes all sensors, providing reliable orientation detection even when the AprilTag is not visible.
-  - Both methods meet the requirement of determining the opponent's orientation with a maximum deviation of 25°.
+  - The gradient merge method could not measure rotation, making it dependent on AprilTags for orientation data.
+  - The AprilTag method meets the requirement of determining the opponent's orientation with a maximum deviation of 25°.
 
 ## Conclusion
 - **Gradient Merge & Centroid Detection:**
-  - This method proved to be effective and fast, utilizing all sensors without relying on the visibility of AprilTags.
-  - It provides reliable and accurate measurements for both position and orientation.
+  - This method proved to be effective and fast for position detection, utilizing all sensors without relying on the visibility of AprilTags.
+  - It provides reliable and accurate measurements for position.
 
 - **AprilTag Detection:**
-  - This method is easy to implement and provides fast and accurate results when the AprilTag is visible.
-  - It is less reliable when the tag is not in the field of view, making it less versatile than the gradient merge method.
+  - This method is easy to implement and provides fast and accurate results for both position and orientation when the AprilTag is visible.
+  - It is less reliable when the tag is not in the field of view, making it less versatile than the gradient merge method for orientation detection.
 
-Overall, both methods have their strengths, but the gradient merge & centroid detection method offers greater flexibility and robustness for our autonomous racing platform.
+Overall, both methods have their strengths. The gradient merge & centroid detection method offers flexibility and robustness for position detection, while the AprilTag detection method is necessary for accurate orientation detection when the tag is visible.
