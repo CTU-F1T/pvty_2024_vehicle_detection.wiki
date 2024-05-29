@@ -12,10 +12,10 @@ Welcome to the F1tenth Opponent Vehicle Detection project wiki. This project was
 The goal of this project is to develop methods capable of detecting an opponent vehicle positioned or moving within 2 meters of the vehicle but no less than 30cm, with high precision and low processing time.
 
 ## Table of Contents
-- [Detection Methods](./Detection_Methods.md)
-- [Chassis and 3D Printed Parts](./Chassis_and_3D_Printed_Parts.md)
-- [Experimental Results](./Experimental_Results.md)
-- [Detection in action](./Detection_in_action.md)
+- [Detection Methods](./Detection Methods)
+- [Chassis and 3D Printed Parts](./Chassis and 3D Printed Parts)
+- [Experimental Results](./Experimental Results)
+- [Detection in action](./Detection in action)
 
 ## F1tenth Overview
 F1tenth is an open-source autonomous racing platform. More information can be found on their [official website](https://f1tenth.org/).
