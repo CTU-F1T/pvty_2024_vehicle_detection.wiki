@@ -1,0 +1,22 @@
+# F1tenth Opponent Vehicle Detection Project
+
+## Introduction
+Welcome to the F1tenth Opponent Vehicle Detection project wiki. This project was undertaken in the summer term of 2024 at CTU Prague for the project PVTY by a dedicated team to develop and implement methods for detecting opponent vehicles in an autonomous racing platform.
+
+## Team
+- @vformi
+- @nevoltom
+- Ignnor
+
+## Project Overview
+The goal of this project is to develop methods capable of detecting an opponent vehicle positioned or moving within 2 meters of the vehicle but no less than 30cm, with high precision and low processing time.
+
+## Table of Contents
+- [Measurements](./Measurements.md)
+- [Chassis and 3D Printed Parts](./Chassis_and_3D_Printed_Parts.md)
+- [Showcase of the Code](./Showcase_of_the_Code.md)
+
+## F1tenth Overview
+F1tenth is an open-source autonomous racing platform. More information can be found on their [official website](https://f1tenth.org/).
+
+[![F1tenth Logo](https://f1tenth.org/Logo_Gradient.gif)]
