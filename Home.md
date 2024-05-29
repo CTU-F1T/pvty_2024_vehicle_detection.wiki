@@ -6,7 +6,7 @@ Welcome to the F1tenth Opponent Vehicle Detection project wiki. This project was
 ## Team
 - @vformi
 - @nevoltom
-- Ignnor
+- @Ignnor
 
 ## Project Overview
 The goal of this project is to develop methods capable of detecting an opponent vehicle positioned or moving within 2 meters of the vehicle but no less than 30cm, with high precision and low processing time.
@@ -19,4 +19,4 @@ The goal of this project is to develop methods capable of detecting an opponent 
 ## F1tenth Overview
 F1tenth is an open-source autonomous racing platform. More information can be found on their [official website](https://f1tenth.org/).
 
-[![F1tenth Logo](https://f1tenth.org/Logo_Gradient.gif)]
+![F1tenth Logo](https://f1tenth.org/Logo_Gradient.gif)
