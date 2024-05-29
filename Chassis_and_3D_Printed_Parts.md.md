@@ -22,17 +22,7 @@ Several custom parts were 3D printed to support the new chassis design:
 ### Photos of the Chassis
 Here are some images showcasing the new chassis design and 3D printed parts:
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <div style="flex: 1 1 45%; max-width: 45%; margin: 5px;">
-    <img src="https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/091183fc-58f1-4cbb-8ef0-de159f61f47e" alt="Chassis Image 1" style="width: 100%;">
-  </div>
-  <div style="flex: 1 1 45%; max-width: 45%; margin: 5px;">
-    <img src="https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/66dc4b78-e098-414a-9b50-335e4a02a4eb" alt="Chassis Image 2" style="width: 100%;">
-  </div>
-  <div style="flex: 1 1 45%; max-width: 45%; margin: 5px;">
-    <img src="https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/e0141443-b7de-4b12-9cfa-5739c9eccea4" alt="Chassis Image 3" style="width: 100%;">
-  </div>
-  <div style="flex: 1 1 45%; max-width: 45%; margin: 5px;">
-    <img src="https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/e16ff7a1-32ba-493a-bcf7-c7b4b5ec41c4" alt="Chassis Image 4" style="width: 100%;">
-  </div>
-</div>
+![IMG_1771](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/8babff7c-2978-4c46-a0f1-35e0db7f3489)
+![IMG_1772](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/8fd35d0e-37f6-4dce-8f9f-7848df2bc60f)
+![IMG_1773](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/2a985549-3c34-4e5d-8661-9d16b4e322fb)
+![IMG_1774](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/561817a1-c0c2-465b-bdea-0dcd96ec331e)
