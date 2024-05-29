@@ -27,7 +27,21 @@ After evaluating various methods, the following were selected:
 - **LIDAR** for precise distance measurement (already part of the F1tenth platform).
 - **Camera-based System** for orientation determination and additional positional data.
 
-## Technical Specifications
+## Detection Methods
+### Gradient Merge & Centroid Detection
+- **Advantages:**
+  - Fast processing.
+  - No AprilTag needed.
+  - Utilizes all sensors.
+
+### AprilTag Detection
+- **Advantages:**
+  - Easy to implement.
+  - Fast processing.
+- **Disadvantages:**
+  - AprilTag must be visible -> utilizes just the camera
+
+## Technical specifications of used sensors 
 
 ### Intel® RealSense™ LiDAR Camera L515
 - **LiDAR Technology:** High-accuracy depth sensing from 0.25 to 9 meters.
