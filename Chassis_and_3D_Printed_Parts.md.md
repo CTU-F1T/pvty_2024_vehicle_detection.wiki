@@ -33,6 +33,6 @@ Here are some images showcasing the new chassis design and 3D printed parts:
     <img src="[path/to/image3.png](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/e0141443-b7de-4b12-9cfa-5739c9eccea4)" alt="Chassis Image 3" style="width: 100%;">
   </div>
   <div style="flex: 1 1 50%; max-width: 50%;">
-    <img src="[path/to/image4.png](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/e16ff7a1-32ba-493a-bcf7-c7b4b5ec41c4)" alt="Chassis Image 4" style="width: 100%;">
+    <img src="https://github.com/CTU-F1T/pvty_2024_vehicle_detection/assets/104455049/e16ff7a1-32ba-493a-bcf7-c7b4b5ec41c4" alt="Chassis Image 4" style="width: 100%;">
   </div>
 </div>
