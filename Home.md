@@ -12,8 +12,9 @@ Welcome to the F1tenth Opponent Vehicle Detection project wiki. This project was
 The goal of this project is to develop methods capable of detecting an opponent vehicle positioned or moving within 2 meters of the vehicle but no less than 30cm, with high precision and low processing time.
 
 ## Table of Contents
-- [Measurements](./Measurements.md)
+- [Detection Methods](./Detection_Methods.md)
 - [Chassis and 3D Printed Parts](./Chassis_and_3D_Printed_Parts.md)
+- [Experimental Results](./Experimental_Results.md)
 - [Showcase of the Code](./Showcase_of_the_Code.md)
 
 ## F1tenth Overview
