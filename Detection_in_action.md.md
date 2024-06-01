@@ -1,2 +1,4 @@
 # Detection in action
-placehodler for the video 
+Here is a demonstration of the final detection. On the left: the top image is the thresholded gradient obtained from the filtered grayscale image. The middle image is the thresholded depth from filtered lidar data. The bottom picture shows the merged gradients. On the right, the top figure is the camera image with the detected AprilTag. The bottom right plot shows the scene from the top view. The detected positions are displayed as markers together with the scan from the planar LIDAR. The green marker is the detection from the Gradient merge & Centroid detection and the blue marker is the detection based on the AprilTag. The red vector shows the estimated heading of the car detected by the AprilTag method.
+
+![Deteciton demo](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/blob/master/imgs/demo.gif?raw=true)
