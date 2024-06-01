@@ -16,6 +16,7 @@ The goal of this project is to develop methods capable of detecting an opponent 
 - [Chassis and 3D Printed Parts](./Chassis_and_3D_Printed_Parts.md)
 - [Experimental Results](./Experimental_Results.md)
 - [Detection in action](./Detection_in_action.md)
+- [Future work](./Future_work.md)
 
 ## F1tenth Overview
 F1tenth is an open-source autonomous racing platform. More information can be found on their [official website](https://f1tenth.org/).
