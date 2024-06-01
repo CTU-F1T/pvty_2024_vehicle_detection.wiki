@@ -3,8 +3,8 @@
 ## Measurement Requirements
 - Detect opponent vehicles within 2 meters but no less than 30cm.
 - Opponent can be anywhere between 9 and 3 o'clock relative to the vehicle.
-- Determine opponent's position with 5cm maximum deviation.
-- Determine opponent's orientation with 25° precision.
+- Determine the opponent's position with a 5cm maximum deviation.
+- Determine the opponent's orientation with 25° precision.
 - Processing time should be less than 300ms.
 
 ## Research on Methods
@@ -28,18 +28,39 @@ After evaluating various methods, the following were selected:
 - **Camera-based System** for orientation determination and additional positional data.
 
 ## Detection Methods
+This project implements two detection methods. We call the first method Gradient Merge & Centroid Detection and the second method is based on detecting AprilTags.
+
 ### Gradient Merge & Centroid Detection
 - **Advantages:**
   - Fast processing.
   - No AprilTag needed.
-  - Utilizes all sensors.
+  - Utilizes LIDAR sensor.
+- **Disadvantages:**
+  - Can not detect if the vehicle is not present.
+  - Can not estimate the heading of the vehicle.
+
+This method is based on using the gradients to estimate the position. First, the image from the camera is converted to grayscale. The grayscale image is filtered with a Gaussian kernel (cv2.GaussianBlur(image, (13, 13), 1)) as it improves the image stability when the camera is in motion. This image is then used for the gradient computation. The gradient is then thresholded by an experimentally set value (10). The result is shown in the following Figure, where the filtered grayscale gradient image is on the left and the thresholded image is on the right. 
+![Grayscale gradient and thresholded gradient](https://raw.githubusercontent.com/CTU-F1T/pvty_2024_vehicle_detection/master/imgs/Screenshot%202024-06-01%20at%209.51.41.png)
+
+The depth image is provided by the LIDAR that is already transformed to the camera frame. The depth image is also filtered with Gaussian kernel (cv2.GaussianBlur(image, (13, 13), 1)) and then thresholded by an experimentally set value (8). The following Figure shows the filtered depth on the left and the thresholded image on the right.
+![Depth gradient and thresholded gradient](https://raw.githubusercontent.com/CTU-F1T/pvty_2024_vehicle_detection/master/imgs/Screenshot%202024-06-01%20at%209.58.23.png)
+
+After thresholding the individual gradients, the gradients are merged by a logical and into a final gradient. This way we can minimise the negative features of both camera and LIDAR. The camera image contains provides good resolution but contains too much detail. The LIDAR gradient has the ability to distinguish object edges without taking the color into account. However the LIDAR data contain a lot of noise resulting in unclear edges. By combining the gradients, we get a result that contains sharp edges and does not have the unnecessary detail of the grayscale gradient. The resulting image is in the following picture. 
+![Merged gradient](https://github.com/CTU-F1T/pvty_2024_vehicle_detection/blob/master/imgs/Screenshot%202024-06-01%20at%2011.19.57.png?raw=true)
+
+After merging the gradients, the centroid of the pixels. The computation of the centroid can be improved by rejecting outliers. The detected centroid is then transformed into the frame of planar LIDAR.
 
 ### AprilTag Detection
 - **Advantages:**
   - Easy to implement.
   - Fast processing.
+  - Detects the heading of the car.
 - **Disadvantages:**
-  - AprilTag must be visible -> utilizes just the camera
+  - AprilTag must be visible.
+  - utilizes only the camera.
+  - the AprilTags will probably not be on the vehicles in the F1/10 competition.
+
+A python library apriltag is used for the AprilTag detection. This library implements a function which detects the AprilTags with their IDs and estimates the relative rotation to the camera. This information is used to calculate the marker in the 2d view and to display the heading vector.
 
 ## Technical specifications of used sensors 
 
